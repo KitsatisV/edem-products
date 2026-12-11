@@ -45,19 +45,19 @@
           "id": "fistiki-kelyfoto-psimeno-almyro",
           "name": "Φιστίκι κελυφωτό",
           "description": "Ψημένο αλμυρό",
-          "price": 20
+          "price": 24
         },
         {
           "id": "fistiki-kelyfoto-psimeno-analato",
           "name": "Φιστίκι κελυφωτό",
           "description": "Ψημένο ανάλατο",
-          "price": 20
+          "price": 24
         },
         {
           "id": "fistiki-kelyfoto-omo",
           "name": "Φιστίκι κελυφωτό",
           "description": "Ωμό",
-          "price": 16
+          "price": 22
         },
         {
           "id": "fistiki-kelyfoto-omi-psicha",
@@ -81,7 +81,7 @@
           "id": "kasioys-omo",
           "name": "Κάσιους",
           "description": "Ωμό",
-          "price": 16
+          "price": 18
         },
         {
           "id": "karydopsicha-omi",
@@ -111,7 +111,7 @@
           "id": "mprazil-nats-omo",
           "name": "Μπραζίλ νατς",
           "description": "Ωμό",
-          "price": 33
+          "price": 28
         },
         {
           "id": "makantamia-omo",
